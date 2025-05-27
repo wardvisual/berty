@@ -3,8 +3,8 @@
   "homepage": "./",
   "scripts": {
     "web": "expo start --web",
-    "build": "expo build:web",
-    "start": "react-native start",
+    "build": "node init && expo build:web",
+    "start": "node init && react-native start",
     "test": "jest",
     "postinstall": "./patchRNW.sh",
     "postuninstall": "./patchRNW.sh"
